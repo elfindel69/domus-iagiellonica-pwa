@@ -27,9 +27,8 @@ npm run preview  # sert dist/ en local
 
 ## Publier sur GitHub Pages
 
-1. Rendre le dépôt public (ou passer sur une offre qui permet Pages en privé).
-2. *Settings → Pages → Source : GitHub Actions*.
-3. *Actions → Deploy to GitHub Pages → Run workflow*.
+Le workflow `.github/workflows/pages.yml` compile le site (`npm run build`) et publie `dist/` à chaque push sur `main`
+(*Settings → Pages → Source : GitHub Actions*). N'utilisez pas le modèle Jekyll de GitHub : il publierait les sources sans les compiler.
 
 Le service worker (`public/sw.js`) rend le site consultable hors ligne là où l'hébergeur l'autorise ; dans un artifact Claude il est simplement ignoré.
 
