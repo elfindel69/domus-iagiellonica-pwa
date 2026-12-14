@@ -1,0 +1,1472 @@
+{
+    "groups": {
+        "#53d0d9": {
+            "label": "Afghanistan",
+            "paths": [
+                "Kabul",
+                "Farah",
+                "Herat",
+                "Maymanah",
+                "Qataghan",
+                "Khyber_Pass",
+                "Qandahar"
+            ]
+        },
+        "#c23b85": {
+            "label": "Albania",
+            "paths": [
+                "Shkodër",
+                "Albania",
+                "Northern_Epirus"
+            ]
+        },
+        "#bdccff": {
+            "label": "Argentina",
+            "paths": [
+                "Chubut",
+                "Santa_Cruz_AR",
+                "Tierra_del_Fuego",
+                "Mendoza",
+                "San_Luis_y_La_Pampa",
+                "Santa_Fe",
+                "Región_Mesopotámica",
+                "Formosa",
+                "Los_Andes",
+                "Tucumán",
+                "San_Juan_y_La_Rioja",
+                "Chaco_Austral",
+                "Río_Negro",
+                "Buenos_Aires"
+            ]
+        },
+        "#49bb7e": {
+            "label": "Australia",
+            "paths": [
+                "Tasmania",
+                "Victoria",
+                "New_South_Wales",
+                "Southwest_Queensland",
+                "Queensland",
+                "Central_Australia",
+                "North_Queensland",
+                "Northern_Territory",
+                "North_West_Australia",
+                "Western_Australia",
+                "South_West_Australia",
+                "South_Australia",
+                "Papua",
+                "Bismarck",
+                "Solomon_Islands",
+                "Kaiser_Wilhelmsland"
+            ]
+        },
+        "#fffeff": {
+            "label": "Austria",
+            "paths": [
+                "Tyrol",
+                "Vorarlberg",
+                "Niederösterreich",
+                "Steiermark_Kärnten",
+                "Oberösterreich",
+                "Burgenland"
+            ]
+        },
+        "#ac7a58": {
+            "label": "Bhutan",
+            "paths": [
+                "Bhutan"
+            ]
+        },
+        "#ffeab1": {
+            "label": "Bolivian Republic",
+            "paths": [
+                "La_Paz",
+                "Santa_Cruz"
+            ]
+        },
+        "#decbe4": {
+            "label": "Burma",
+            "paths": [
+                "Arakan",
+                "Magwe",
+                "Sagaing",
+                "Federated_Shan_States",
+                "Mandalay",
+                "Kentung_and_Yawnghwe",
+                "Irrawaddy",
+                "Pegu",
+                "Tenasserim"
+            ]
+        },
+        "#ff4979": {
+            "label": "British Malaya",
+            "paths": [
+                "Singapore",
+                "North_Borneo",
+                "Malaya",
+                "Sarawak",
+                "Sabah",
+                "Brunei"
+            ]
+        },
+        "#fdd49e": {
+            "label": "India",
+            "paths": [
+                "Rajahsthan",
+                "Delhi",
+                "Bihar",
+                "West_Bengal",
+                "Assam",
+                "Arunachal_Pradesh",
+                "Orissa",
+                "Gujarat",
+                "Hyderabad",
+                "Mysore",
+                "Bahawalpur",
+                "East_Punjab",
+                "United_Provinces",
+                "Gwalior",
+                "Central_India",
+                "Central_Provinces",
+                "Bastar",
+                "Northern_Madras",
+                "Southern_Madras",
+                "Madras_States",
+                "Manipur",
+                "Sikkim",
+                "Goa",
+                "French_India",
+                "Bombay",
+                "Kolhapur_and_Deccan"
+            ]
+        },
+        "#329a00": {
+            "label": "Bulgaria",
+            "paths": [
+                "Plovdiv",
+                "Moesia",
+                "Sofia",
+                "Burgas"
+            ]
+        },
+        "#ca828b": {
+            "label": "Chile",
+            "paths": [
+                "Arica_y_Tarapacá",
+                "Antofagasta",
+                "Easter_Island",
+                "Atacama",
+                "Santiago",
+                "Araucanía",
+                "Aysén",
+                "Magallanes"
+            ]
+        },
+        "#dfe5a0": {
+            "label": "China",
+            "paths": [
+                "Nanning",
+                "Guangzhou",
+                "Guangdong",
+                "Guangxi",
+                "Hainan",
+                "Yunnan",
+                "Dali",
+                "Haixi",
+                "Golog",
+                "Qinghai",
+                "Jiuquan",
+                "Ningxia",
+                "Gansu",
+                "Gannan",
+                "Kunlun_Shan",
+                "Urumqi",
+                "Dabancheng",
+                "Dzungaria",
+                "Taklamakan",
+                "Yarkand",
+                "Shanxi",
+                "Ordos",
+                "Suiyuan",
+                "Shaanxi",
+                "Xikang",
+                "Ganzi",
+                "Liangshan",
+                "Zunyi",
+                "Sichuan",
+                "Guizhou",
+                "Hunan",
+                "Jiangxi",
+                "Fujian",
+                "Zhejiang",
+                "Huangshan",
+                "Changde",
+                "Henan",
+                "Anhui",
+                "Shanghai",
+                "Jiangsu",
+                "Hebei",
+                "Beijing",
+                "Xian",
+                "Shandong",
+                "Qingdao",
+                "Chengdu",
+                "Chongqing",
+                "Wuhan",
+                "Suzhou",
+                "Nanjing",
+                "Jinan",
+                "Beiping",
+                "Hebei-Chahar",
+                "Yan’an",
+                "Shaanbei",
+                "Pailingmiao",
+                "Yulin",
+                "Guyuan",
+                "Wuwei",
+                "Alxa",
+                "Khotan",
+                "Chamdo",
+                "Nanlu",
+                "Hubei",
+                "Guangzhouwan",
+                "East_Hebei",
+                "Dalian",
+                "Liaoning",
+                "Heilungkiang",
+                "Kirin",
+                "Sungkiang",
+                "Liaobei",
+                "Jehol",
+                "Xilingol",
+                "Chahar",
+                "Hulunbuir"
+            ]
+        },
+        "#fff375": {
+            "label": "Colombia",
+            "paths": [
+                "Meta",
+                "Cundinamarca",
+                "La_Libertad"
+            ]
+        },
+        "#927a30": {
+            "label": "Costa Rica",
+            "paths": [
+                "Costa_Rica"
+            ]
+        },
+        "#8b40a6": {
+            "label": "Cuba",
+            "paths": [
+                "Cuba"
+            ]
+        },
+        "#46d8cb": {
+            "label": "Czechoslovakia",
+            "paths": [
+                "Bohemia",
+                "Moravia",
+                "Western_Slovakia",
+                "Southern_Slovakia",
+                "Eastern_Slovakia",
+                "Podkarpatská_Rus",
+                "Czeské_Slezsko",
+                "Tešínsko",
+                "North_Sudetenland",
+                "South_Sudetenland"
+            ]
+        },
+        "#c79679": {
+            "label": "Denmark",
+            "paths": [
+                "Jylland",
+                "Sønderjylland",
+                "Sjaelland",
+                "Fyn",
+                "Bornholm",
+                "Faroe_Islands",
+                "Greenland"
+            ]
+        },
+        "#bea0f0": {
+            "label": "Dominican Republic",
+            "paths": [
+                "Dominican_Republic"
+            ]
+        },
+        "#9b3e33": {
+            "label": "Dominion of Canada",
+            "paths": [
+                "Haida_Gwaii",
+                "Yukon_Territory",
+                "Upper_British_Columbia",
+                "British_Columbia",
+                "Alberta",
+                "Northwest_Territories",
+                "Northern_Saskatchewan",
+                "Saskatchewan",
+                "Northern_Manitoba",
+                "Manitoba",
+                "Northern_Ontario",
+                "Districts_of_Ontario",
+                "Nunavut",
+                "Ouest_du_Quebec",
+                "Nord_du_Quebec",
+                "Saguenay",
+                "Maurice",
+                "Saint_Lawrence",
+                "Cote_Nord",
+                "Southern_Ontario",
+                "New_Brunswick",
+                "Vancouver_Island",
+                "Nova_Scotia"
+            ]
+        },
+        "#e31a1c": {
+            "label": "Indonesia",
+            "paths": [
+                "Kalimantan",
+                "Sumatra",
+                "Java",
+                "Sulawesi",
+                "Lesser_Sunda_Islands",
+                "West_Papua",
+                "The_Moluccas",
+                "Aru_Islands",
+                "Interior_Borneo"
+            ]
+        },
+        "#ffbe7f": {
+            "label": "Ecuador",
+            "paths": [
+                "Pastaza",
+                "Galapagos_Islands",
+                "Ecuador"
+            ]
+        },
+        "#fabe78": {
+            "label": "El Salvador",
+            "paths": [
+                "El_Salvador"
+            ]
+        },
+        "#c3a5f5": {
+            "label": "Ethiopia",
+            "paths": [
+                "Bale",
+                "Shewa",
+                "Sidamo",
+                "Illubabor_Kaffa",
+                "Welega",
+                "Gojjam",
+                "Begemder",
+                "Tigray",
+                "Wello",
+                "Hararghe",
+                "Afar",
+                "Eritrea"
+            ]
+        },
+        "#ffffff": {
+            "label": "Finland",
+            "paths": [
+                "Turku",
+                "Häme",
+                "Vaasa",
+                "Oulu",
+                "Aland_Islands",
+                "Uusimaa",
+                "Mikkeli",
+                "Kuopio",
+                "Kymi",
+                "Karjala",
+                "Lappi",
+                "Petsamo",
+                "Salla"
+            ]
+        },
+        "#4993ff": {
+            "label": "France",
+            "paths": [
+                "Loire",
+                "Brittany",
+                "Normandy",
+                "Picardy",
+                "Nord_Pas_de_Calais",
+                "Ile_de_France",
+                "Centre",
+                "Poitou",
+                "Aquitaine",
+                "Pyrénées_Atlantiques",
+                "Midi_Pyrenees",
+                "Languedoc",
+                "Bouches_du_Rhone",
+                "Savoy",
+                "Var",
+                "Alpes",
+                "Rhone",
+                "Centre_Sud",
+                "Auvergne",
+                "Bourgogne",
+                "Champagne",
+                "Franche_Comte",
+                "Alsace_Lorraine",
+                "Corsica",
+                "Tlemcen",
+                "Algiers",
+                "Constantine",
+                "Tunisia",
+                "Gabès",
+                "Algerian_Desert",
+                "Marrakech",
+                "Casablanca",
+                "Tombouctou",
+                "Mauritanian_Desert",
+                "Mauritania",
+                "Gao",
+                "Kayes_Koulikoro",
+                "Guinea",
+                "Bamako",
+                "Upper_Volta",
+                "Niger",
+                "Southern_Sahara",
+                "Ivory_Coast",
+                "Togo",
+                "Dahomey",
+                "Cameroon",
+                "Chad",
+                "Borkou_Ennedi_Tibesti",
+                "Senegal",
+                "Middle_Congo",
+                "Equatorial_Africa",
+                "Tonkin",
+                "Laos",
+                "Cambodia",
+                "Southern_Indochina",
+                "French_Guiana",
+                "French_Caribbean",
+                "French_Somaliland",
+                "Reunion",
+                "Comoro_Islands",
+                "Kerguelen",
+                "Tahiti",
+                "New_Caledonia",
+                "Nendo",
+                "Saint_Pierre_and_Miquelon",
+                "Gabon",
+                "Limousin",
+                "Trong_Bo"
+            ]
+        },
+        "#525252": {
+            "label": "Germany",
+            "paths": [
+                "Weser_Ems",
+                "Hannover",
+                "Westfalen",
+                "Rhineland",
+                "Moselland",
+                "Hessen",
+                "Thüringen",
+                "Holstein",
+                "Schleswig",
+                "Mecklenburg",
+                "Brandenburg",
+                "Franken",
+                "Württemberg",
+                "Oberbayern",
+                "Niederbayern",
+                "Sachsen",
+                "Vorpommern",
+                "Baden"
+            ]
+        },
+        "#473070": {
+            "label": "Guatemala",
+            "paths": [
+                "Guatemala"
+            ]
+        },
+        "#ab6f72": {
+            "label": "Haiti",
+            "paths": [
+                "Haiti"
+            ]
+        },
+        "#809141": {
+            "label": "Honduras",
+            "paths": [
+                "Honduras"
+            ]
+        },
+        "#c79779": {
+            "label": "Iceland",
+            "paths": [
+                "Iceland"
+            ]
+        },
+        "#5c927e": {
+            "label": "Iran",
+            "paths": [
+                "Semnan",
+                "Khorasan",
+                "Gilan",
+                "Hamadan",
+                "Isfahan",
+                "Fars",
+                "Kerman",
+                "Sistan",
+                "Tehran",
+                "Kurdistan",
+                "Khuzestan",
+                "South_Khorasan",
+                "Yazd",
+                "North_Khorasan",
+                "West_Azerbaijan",
+                "East_Azerbaijan",
+                "Ilam"
+            ]
+        },
+        "#e79481": {
+            "label": "Iraq",
+            "paths": [
+                "Al_Hajara",
+                "Mosul",
+                "Baghdad",
+                "Al_Basrah",
+                "Al_Anbar"
+            ]
+        },
+        "#68cf75": {
+            "label": "Ireland",
+            "paths": [
+                "Munster",
+                "Connaught",
+                "Leinster"
+            ]
+        },
+        "#56a552": {
+            "label": "Italy",
+            "paths": [
+                "Sicilia",
+                "Calabria",
+                "Campania",
+                "Abruzzo",
+                "Toscana",
+                "Piemonte",
+                "Emilia_Romagna",
+                "Lazio",
+                "Puglia",
+                "Sardegna",
+                "Lombardia",
+                "Veneto",
+                "Trentino",
+                "Alto_Adige",
+                "Litorale",
+                "Istria",
+                "Zara",
+                "Dodecanese",
+                "Somaliland"
+            ]
+        },
+        "#fee8c8": {
+            "label": "Japan",
+            "paths": [
+                "Kyushu",
+                "Chugoku",
+                "Shikoku",
+                "Kansai",
+                "Hokuriku",
+                "Tokai",
+                "Kanto",
+                "Tohoku",
+                "Koshinetsu",
+                "Hokkaido",
+                "South_Korea",
+                "North_Korea",
+                "Okinawa",
+                "Taiwan",
+                "South_Sakhalin",
+                "Kuril_Islands",
+                "Iwo_Jima",
+                "Marcus_Island",
+                "Marshall_Islands",
+                "Caroline_Islands",
+                "Palau",
+                "Saipan",
+                "Minami_Tohoku",
+                "Kita-Tohoku",
+                "Kitakyūshū",
+                "Minami_Kyūshū",
+                "San’yo",
+                "San’in"
+            ]
+        },
+        "#79ebff": {
+            "label": "Kingdom of Greece",
+            "paths": [
+                "Peloponnese",
+                "Attica",
+                "Epirus",
+                "Central_Macedonia",
+                "Thrace",
+                "Crete",
+                "Aegean_Islands"
+            ]
+        },
+        "#ffa47f": {
+            "label": "Kingdom of Hungary",
+            "paths": [
+                "Northern_Hungary",
+                "Tiszántúl",
+                "Bács_Kiskun",
+                "South_Transdanubia",
+                "North_Transdanubia"
+            ]
+        },
+        "#cdafff": {
+            "label": "Liberia",
+            "paths": [
+                "Liberia"
+            ]
+        },
+        "#86c66c": {
+            "label": "Mexico",
+            "paths": [
+                "Baja_California",
+                "Sonora",
+                "Chihuahua",
+                "Durango",
+                "Coahuila",
+                "Tamaulipas",
+                "Mexico_City",
+                "Guerrero",
+                "Jalisco",
+                "Oaxaca",
+                "Veracruz",
+                "Chiapas",
+                "Yucatan"
+            ]
+        },
+        "#5a771d": {
+            "label": "Mongolia",
+            "paths": [
+                "Khovd",
+                "Ulaanbaatar",
+                "Khövsgöl",
+                "Gobi",
+                "Dornod"
+            ]
+        },
+        "#c8aafa": {
+            "label": "Nepal",
+            "paths": [
+                "Nepal"
+            ]
+        },
+        "#ffb35f": {
+            "label": "Netherlands",
+            "paths": [
+                "Holland",
+                "Friesland",
+                "Brabant",
+                "Suriname",
+                "Curaçao"
+            ]
+        },
+        "#b99beb": {
+            "label": "New Zealand",
+            "paths": [
+                "North_Island",
+                "South_Island",
+                "Samoa"
+            ]
+        },
+        "#92b2bf": {
+            "label": "Nicaragua",
+            "paths": [
+                "Nicaragua"
+            ]
+        },
+        "#623c3c": {
+            "label": "Norway",
+            "paths": [
+                "Vestlandet",
+                "Agder",
+                "Telemark",
+                "Oslofjord",
+                "Trøndelag",
+                "Helgeland",
+                "Troms",
+                "Nordland",
+                "Opplandene",
+                "Finnmark",
+                "Jan_Mayen"
+            ]
+        },
+        "#a65628": {
+            "label": "Oman",
+            "paths": [
+                "Oman",
+                "Muscat",
+                "Musandam",
+                "Dhofar"
+            ]
+        },
+        "#9e8add": {
+            "label": "Panama",
+            "paths": [
+                "Panamá"
+            ]
+        },
+        "#fff6ff": {
+            "label": "Peru",
+            "paths": [
+                "Loreto",
+                "Lima",
+                "Arequipa",
+                "Ucayali",
+                "Tacna_Moquegua"
+            ]
+        },
+        "#b496e6": {
+            "label": "Philippines",
+            "paths": [
+                "Luzon",
+                "Manila",
+                "Mindanao",
+                "Cebu",
+                "Palawan",
+                "Central_Islands",
+                "Samar",
+                "Bataan",
+                "Western_Visayas",
+                "Eastern_Visayas",
+                "Northern_Mindanao",
+                "Davao",
+                "Zamboanga"
+            ]
+        },
+        "#ff7789": {
+            "label": "Poland",
+            "paths": [
+                "Warszawa",
+                "Płock",
+                "Białystok",
+                "Polesie",
+                "Nowogródek",
+                "Wilejka",
+                "Wilno",
+                "Lublin",
+                "Kielce",
+                "Gdynia",
+                "Poznan",
+                "Danzig",
+                "Lodz",
+                "Kraków",
+                "Katowice",
+                "Jubaland",
+                "Garissa",
+                "Nairobi",
+                "Nyanza_Rift_Valley",
+                "Mombasa",
+                "Madagascar",
+                "Oberschlesien",
+                "Niederschlesien",
+                "Ostmark",
+                "Hinterpommern",
+                "Ermland_Masuren",
+                "Königsberg",
+                "Vitebsk",
+                "Minsk",
+                "Bobruysk",
+                "Mozyr",
+                "Sūduva",
+                "Kaunas",
+                "Aukštaitija",
+                "Žemaitija",
+                "Klaipeda",
+                "Zemgale",
+                "Rīga",
+                "Kurzeme",
+                "Wołyn",
+                "Lwów",
+                "Stanisławów"
+            ]
+        },
+        "#33965b": {
+            "label": "Portugal",
+            "paths": [
+                "Beja",
+                "Cabinda",
+                "Santarém",
+                "Lisbon",
+                "Guarda",
+                "Porto",
+                "Azores",
+                "Madeira",
+                "Cabo_Verde",
+                "South_West_Angola",
+                "Zambesi",
+                "Luanda",
+                "Manica_e_Sofala",
+                "Zambezia_Moçambique",
+                "Lourenço_Marques",
+                "Macau",
+                "Portuguese_Guinea",
+                "Sao_Tome",
+                "Portuguese_Timor"
+            ]
+        },
+        "#4696fa": {
+            "label": "Republic of Paraguay",
+            "paths": [
+                "Paraguay",
+                "Chaco_Boreal"
+            ]
+        },
+        "#ffff77": {
+            "label": "Romania",
+            "paths": [
+                "Oltenia",
+                "Banat",
+                "North_Transylvania",
+                "Muntenia",
+                "Transylvania",
+                "Moldova",
+                "Bessarabia",
+                "Dobrudja",
+                "Crisana",
+                "Southern_Bessarabia",
+                "Northern_Dobruja",
+                "Bucovina"
+            ]
+        },
+        "#2166ac": {
+            "label": "Russia",
+            "paths": [
+                "Sverdlovsk",
+                "Tobolsk",
+                "Syktyvkar",
+                "Kirov",
+                "Mari_El",
+                "Udmurtia",
+                "Yaroslavl",
+                "Moscow",
+                "Rzhev",
+                "Tikhvin",
+                "Onega",
+                "Murmansk",
+                "Arkhangelsk",
+                "Kargopol",
+                "Ivanovo",
+                "Gorky",
+                "Ufa",
+                "Tyumen",
+                "Northern_Urals",
+                "Pechora",
+                "Nenets",
+                "Kotlas",
+                "Salekhard",
+                "Yamalia",
+                "Perm",
+                "Zlatoust",
+                "Vologda",
+                "Novgorod",
+                "Luga",
+                "Leningrad",
+                "Volkhov",
+                "Olonets",
+                "Kalinin",
+                "Nevel",
+                "Pskov",
+                "Bryansk",
+                "Roslavl",
+                "Smolensk",
+                "Kaluga",
+                "Kursk",
+                "Orel",
+                "Tula",
+                "Lipetsk",
+                "Belgorod",
+                "Crimea",
+                "Voronezh",
+                "Tambov",
+                "Ryazan",
+                "Penza",
+                "Krasnodar",
+                "Stavropol",
+                "Volgodonsk",
+                "Mikhaylovka",
+                "Saratov",
+                "Ulyanovsky",
+                "Stalingrad",
+                "Balakovo",
+                "Kuybyshev",
+                "Kazan",
+                "Chuvashia",
+                "Engels_Marxstadt",
+                "Ural’sk",
+                "Kalmykia",
+                "Astrakhan",
+                "Magnitogorsk",
+                "Kostanay",
+                "Guryev",
+                "Akhtubinsk",
+                "Orenburg",
+                "Karakalpakstan",
+                "Khiva",
+                "Ust_Urt",
+                "Ashkhabad",
+                "Tashauz",
+                "Bukhara",
+                "Tashkent",
+                "Kyzyl_Orda",
+                "Navoi",
+                "Karagandy",
+                "Akmolinsk",
+                "Omsk",
+                "Chelyabinsk",
+                "Tomsk",
+                "Surgut",
+                "Yeniseisk",
+                "Pavlodar",
+                "Altai_Krai",
+                "Novosibirsk",
+                "Khakassia",
+                "Oyrot_Region",
+                "Semipalatinsk",
+                "Ayaguz",
+                "Alma_Ata",
+                "Pamir",
+                "Stalinabad",
+                "Sochi",
+                "Kabardino_Balkaria",
+                "North_Ossetia",
+                "Chechnya_Ingushetia",
+                "Dagestan",
+                "Abkhazia",
+                "Georgia",
+                "Azerbaijan",
+                "Armenia",
+                "Dudinka",
+                "Khatangsky",
+                "Udachny",
+                "Verkhoyansk",
+                "Yakutsk",
+                "Bodaybo",
+                "Buryatia",
+                "Bratsk",
+                "Krasnoyarsk",
+                "Irkutsk",
+                "Kirensk",
+                "Chita",
+                "Amur",
+                "Birobidzhan",
+                "Khabarovsk",
+                "Nikolayevsk",
+                "Okhotsk",
+                "Kolyma",
+                "Chukotka",
+                "Kamchatka",
+                "Magadan",
+                "North_Sakhalin",
+                "Vladivostok",
+                "Chukchi_Peninsula",
+                "Tannu_Tuva",
+                "Gomel",
+                "Millerovo",
+                "Rostov"
+            ]
+        },
+        "#def7c6": {
+            "label": "Saudi Arabia",
+            "paths": [
+                "Madinah",
+                "Asir_Makkah",
+                "Nejd",
+                "Jawf",
+                "Tabuk",
+                "Al_Qassim",
+                "Dammam",
+                "Najiran",
+                "Rub_al_Khali"
+            ]
+        },
+        "#62bd52": {
+            "label": "Second Brazilian Republic",
+            "paths": [
+                "Punta_Porá",
+                "Amazonas",
+                "Acre",
+                "Guaporé",
+                "Goiás",
+                "Paraná",
+                "Rio_Grande_do_Sul",
+                "São_Paulo",
+                "Rio_de_Janeiro",
+                "Bahia",
+                "Tocantins",
+                "Pará",
+                "Amapá",
+                "Maranhão",
+                "Piauí",
+                "Pernambuco",
+                "Ceará",
+                "Rio_Branco",
+                "Amazon_impassable_6",
+                "Mato_Grosso",
+                "Minas_Gerais",
+                "Espírito_Santo",
+                "Rio_Grande_do_Norte",
+                "Amazon_impassable_5",
+                "Amazon_impassable_2",
+                "Amazon_impassable_8",
+                "Amazon_impassable_7",
+                "Amazon_impassable_1",
+                "Amazon_impassable_4",
+                "Amazon_impassable_3",
+                "Santa_Catarina"
+            ]
+        },
+        "#d7f0c8": {
+            "label": "Siam",
+            "paths": [
+                "Northern_Malay",
+                "Siam",
+                "Isan",
+                "Lanna"
+            ]
+        },
+        "#be96fa": {
+            "label": "South Africa",
+            "paths": [
+                "Karas",
+                "Khomas",
+                "Kunene",
+                "Otjozondjupa",
+                "Cape",
+                "Transvaal",
+                "Natal"
+            ]
+        },
+        "#ffff79": {
+            "label": "Spain",
+            "paths": [
+                "Madrid",
+                "León",
+                "Galicia",
+                "Asturias",
+                "Guadalajara",
+                "Eastern_Aragón",
+                "Navarra",
+                "País_Vasco",
+                "Valladolid",
+                "Burgos",
+                "Western_Aragón",
+                "Cataluña",
+                "Valencia",
+                "Murcia",
+                "Córdoba",
+                "Extremadura",
+                "Salamanca",
+                "Sevilla",
+                "Ciudad_Real",
+                "Islas_Baleares",
+                "Granada",
+                "Spanish_Africa",
+                "Rio_de_Oro",
+                "Islas_Canarias",
+                "Sidi_Ifni",
+                "Equatorial_Guinea"
+            ]
+        },
+        "#2eadff": {
+            "label": "Sweden",
+            "paths": [
+                "Småland",
+                "Östergötland",
+                "Västergötland",
+                "Skåne",
+                "Bohuslän",
+                "Gävleborg",
+                "Södermanland",
+                "Gotland",
+                "Dalarna",
+                "Värmland",
+                "Jämtland",
+                "Västerbotten",
+                "Norrbotten"
+            ]
+        },
+        "#c15151": {
+            "label": "Switzerland",
+            "paths": [
+                "Jura_Mountains",
+                "Swiss_Plateau",
+                "Western_Swiss_Alps",
+                "Eastern_Swiss_Alps",
+                "Ticino"
+            ]
+        },
+        "#456722": {
+            "label": "Tibet",
+            "paths": [
+                "Ngari",
+                "Shigatse",
+                "Nagqu"
+            ]
+        },
+        "#c7e9b4": {
+            "label": "Turkey",
+            "paths": [
+                "Istanbul",
+                "Edirne",
+                "Izmit",
+                "Bursa",
+                "Afyon",
+                "Antalya",
+                "Izmir",
+                "Konya",
+                "Ankara",
+                "Kayseri",
+                "Mersin",
+                "Malatya",
+                "Diyarbakır",
+                "Hakkari",
+                "Van",
+                "Kastamonu",
+                "Amasya",
+                "Tunceli",
+                "Sivas",
+                "Samsun",
+                "Trabzon"
+            ]
+        },
+        "#737373": {
+            "label": "UBD",
+            "paths": [
+                "Latgale",
+                "Vidzeme",
+                "Tartu",
+                "Virumaa",
+                "Harju",
+                "Pärnu",
+                "Saaremaa"
+            ]
+        },
+        "#4393c3": {
+            "label": "Ukraine",
+            "paths": [
+                "Zhytomyr",
+                "Proskuriv",
+                "Kyiv",
+                "Chernigov",
+                "Sumy",
+                "Voroshilovgrad",
+                "Stalino",
+                "Kharkov",
+                "Poltava",
+                "Cherkasy",
+                "Mykolaiv",
+                "Dnipropetrovsk",
+                "Kherson",
+                "Zaporozhe",
+                "Odessa",
+                "Balta_Tiraspol",
+                "Vinnytsia"
+            ]
+        },
+        "#ff4879": {
+            "label": "United Kingdom",
+            "paths": [
+                "Shetland_Islands",
+                "Scottish_Highlands",
+                "Lanark",
+                "Cumbria",
+                "Yorkshire",
+                "Lothian",
+                "Aberdeenshire",
+                "East_Midlands",
+                "West_Midlands",
+                "Wales",
+                "Northern_Ireland",
+                "Isle_of_Man",
+                "Lancashire",
+                "Northumberland",
+                "Gloucestershire",
+                "South_West_England",
+                "Greater_London_Area",
+                "East_Anglia",
+                "Sussex",
+                "Gibraltar",
+                "Malta",
+                "Cyprus",
+                "Kuwait",
+                "Qatar",
+                "Abu_Dhabi",
+                "Socotra",
+                "British_Somaliland",
+                "Seychelles",
+                "Uganda",
+                "Malawi",
+                "Rhodesia",
+                "Bechuanaland",
+                "Mauritius",
+                "Diego_Garcia",
+                "Maldives",
+                "Ceylon",
+                "Andaman",
+                "Hong_Kong",
+                "Cocos_Islands",
+                "Christmas_Island",
+                "Fiji",
+                "Ellice_Islands",
+                "Gilbert_Islands",
+                "Nauru",
+                "British_Guyana",
+                "British_Honduras",
+                "Jamaica",
+                "Northern_Bahamas",
+                "Windward_Islands",
+                "Trinidad",
+                "Leeward_Islands",
+                "Bermuda",
+                "Newfoundland",
+                "Labrador",
+                "Falkland_Islands",
+                "South_Georgia",
+                "Ascension",
+                "Saint_Helena",
+                "Gambia",
+                "Sierra_Leone",
+                "Ghana",
+                "Lagos",
+                "Benue",
+                "Sokoto",
+                "Borno",
+                "Southern_Bahamas",
+                "Pitcairn_Island",
+                "Northeast_Rhodesia",
+                "Barotziland",
+                "South_Yemen",
+                "Bahrain",
+                "Tanganyika",
+                "Province_of_Aden"
+            ]
+        },
+        "#57a1ff": {
+            "label": "United States",
+            "paths": [
+                "Florida",
+                "Mississippi",
+                "Arkansas",
+                "Oklahoma",
+                "Kansas",
+                "Texas",
+                "Louisiana",
+                "Missouri",
+                "Illinois",
+                "Tennessee",
+                "Alabama",
+                "Georgia_US",
+                "South_Carolina",
+                "North_Carolina",
+                "Virginia",
+                "Maryland",
+                "Pennsylvania",
+                "New_Jersey",
+                "New_York",
+                "New_England",
+                "Indiana",
+                "Michigan",
+                "Ohio",
+                "West_Virginia",
+                "Kentucky",
+                "Wisconsin",
+                "Iowa",
+                "South_Dakota",
+                "Nebraska",
+                "New_Mexico",
+                "Arizona",
+                "Nevada",
+                "Oregon",
+                "Washington",
+                "Idaho",
+                "Utah",
+                "Colorado",
+                "Wyoming",
+                "Montana",
+                "North_Dakota",
+                "Minnesota",
+                "California",
+                "Alaska",
+                "Hawaii",
+                "Midway_Island",
+                "Johnston_Atoll",
+                "Line_Islands",
+                "Phoenix_Island",
+                "Wake_Island",
+                "Guam",
+                "Attu_Island",
+                "Puerto_Rico",
+                "Panamá_Canal"
+            ]
+        },
+        "#abbe99": {
+            "label": "Uruguay",
+            "paths": [
+                "Cerro_Largo",
+                "Paysandú",
+                "Montevideo"
+            ]
+        },
+        "#acbe99": {
+            "label": "Venezuela",
+            "paths": [
+                "Miranda",
+                "Zulia",
+                "Bolivar"
+            ]
+        },
+        "#905d5d": {
+            "label": "Yemen",
+            "paths": [
+                "North_Yemen"
+            ]
+        },
+        "#5e5ea4": {
+            "label": "Yugoslavia",
+            "paths": [
+                "Herzegovina",
+                "Dalmatia",
+                "Ljubljana",
+                "North_Slovenia",
+                "Croatia",
+                "Bosnia",
+                "West_Banat",
+                "Serbia",
+                "Morava",
+                "Montenegro",
+                "Kosovo",
+                "Macedonia",
+                "Southern_Serbia",
+                "Backa",
+                "Debar"
+            ]
+        },
+        "#5aae61": {
+            "label": "Pakistan",
+            "paths": [
+                "East_Bengal",
+                "South_Baluchistan",
+                "Kalat",
+                "Sibi",
+                "North_Baluchistan",
+                "Waziristan",
+                "West_Punjab",
+                "Northern_Kashmir",
+                "Peshawar",
+                "Kashmir",
+                "Sind"
+            ]
+        },
+        "#2b8cbe": {
+            "label": "Korea",
+            "paths": [
+                "Hamgyong",
+                "Pyongan-Hwanghae",
+                "Chungcheong-Jeolla",
+                "Gangwon",
+                "Gyeongsang",
+                "Gyeonggi"
+            ]
+        },
+        "#a6dba0": {
+            "label": "Jordan",
+            "paths": [
+                "Jordan"
+            ]
+        },
+        "#a6cee3": {
+            "label": "Israel",
+            "paths": [
+                "Palestine"
+            ]
+        },
+        "#70a494": {
+            "label": "Syria",
+            "paths": [
+                "Hatay",
+                "Aleppo",
+                "Damascus",
+                "Deir_az_Zur"
+            ]
+        },
+        "#d6604d": {
+            "label": "Lebanon",
+            "paths": [
+                "Lebanon"
+            ]
+        },
+        "#f6edbd": {
+            "label": "Egypt",
+            "paths": [
+                "Upper_Nile",
+                "Bahr_al_Ghazal",
+                "Kurdufan",
+                "Blue_Nile",
+                "South_Darfur",
+                "North_Darfur",
+                "Khartoum",
+                "Kassala",
+                "Eastern_Desert",
+                "Western_Desert",
+                "Aswan",
+                "Cairo",
+                "Sinai",
+                "Suez",
+                "Alexandria",
+                "Matrouh"
+            ]
+        },
+        "#66c2a4": {
+            "label": "Libya",
+            "paths": [
+                "Libyan_Desert",
+                "Sirte",
+                "Tripoli",
+                "Tripolitania",
+                "El_Agheila",
+                "Cyrenaica",
+                "Derna",
+                "Benghasi"
+            ]
+        },
+        "#ffffbf": {
+            "label": "Belgium",
+            "paths": [
+                "Vlaanderen",
+                "Wallonie",
+                "Ardennes",
+                "Antwerpen",
+                "Elisabethville",
+                "Lusambo",
+                "Costermansville",
+                "Burundi",
+                "Rwanda",
+                "Stanleyville",
+                "Coquilhatville",
+                "Leopoldville"
+            ]
+        },
+        "#80cdc1": {
+            "label": "Luxembourg",
+            "paths": [
+                "Luxembourg"
+            ]
+        }
+    }
+}
